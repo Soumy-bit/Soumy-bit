@@ -18,6 +18,10 @@
 
 ## Featured Projects
 
+- [DeveloperPortfolio](https://github.com/Soumy-bit/DeveloperPortfolio)
+
+Semester capstone repository: lab evidence, resume, and learning roadmap
+
 - [CSE103 Lab — LAB 3](https://github.com/soumy-bit/cse103-lab-LAB3)
 
 Git workflows, API interaction, and Markdown documentation
